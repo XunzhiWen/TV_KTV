@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="320"
+                android:endY="180"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#FF121829"
+                    android:offset="0" />
+                <item
+                    android:color="#FF1C2747"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FF0E5378"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Music note circle -->
+    <path
+        android:fillColor="#FF25D3B8"
+        android:pathData="M96,90m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0" />
+    <!-- Eighth note icon -->
+    <path
+        android:fillColor="#FF0D1422"
+        android:pathData="M94,70v25.5c-1.8,-1 -4,-1.4 -6.3,-0.8c-4.1,1 -6.9,4.7 -6.1,8.5c0.8,3.8 4.8,6.1 8.9,5.1c3.6,-0.9 6.1,-4 6.1,-7.4V80h11v-10H94z" />
+    <!-- Accent bars for KTV -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M148,74h10v32h-10zM168,62h10v44h-10zM188,80h10v26h-10zM208,68h10v38h-10zM228,84h10v22h-10z" />
+</vector>
